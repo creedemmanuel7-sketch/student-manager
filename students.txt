@@ -1,0 +1,3 @@
+Adi;12.5
+NOPEGNON;17.00
+ADA;5.00
