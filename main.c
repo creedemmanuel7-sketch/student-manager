@@ -47,7 +47,7 @@ void trierParNote(Etudiant liste[], int n, int croissant) {
             }
         }
     }
-    printf(" Liste triee par mérite.\n");
+    printf(" Liste triee par merite.\n");
 }
 
 // --- NOUVELLE FONCTION : AJOUTER UN ETUDIANT ---
